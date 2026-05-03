@@ -1,0 +1,6 @@
+{
+  "name": "Royal Irrigation: Golf Dar Es Salam",
+  "description": "Professional golf course irrigation and maintenance management system for Royal Golf Dar Es Salam, featuring interactive maps, real-time sprinkler control, task management, and AI-enabled water optimization.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["AI-powered irrigation logic", "Interactive map digitization", "Real-time task tracking"]
+}
